@@ -6,13 +6,15 @@ return {
 		vim.o.timeout = true
 		vim.o.timeoutlen = 300
 	end,
-	opts = { preset = "classic" },
-	config = function()
-		require("which-key").add({
-			{ "<localleader>s", name = "Surround" },
-			{ "<localleader>o", name = "Obsidian" },
-			{ "<leader>a", name = "Toggle Term Send Stuff" },
-			{ "<localleader>m", name = "Markdown" },
-		})
-	end,
+	opts = {
+		preset = "modern",
+		spec = {
+			{ "<localleader>s", group = "Surround" },
+			{ "<localleader>o", group = "Obsidian" },
+			{ "<localleader>m", group = "Markdown" },
+			{ "<leader>a", group = "Term Send Stuff" },
+			{ "<leaser>s", group = "Flash" },
+			{ "\\", group = "Local leader" },
+		},
+	},
 }

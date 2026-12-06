@@ -28,6 +28,23 @@ mapv("<leader>as", "<cmd>ToggleTermSendVisualSelection<cr>", "Send Visual Select
 -- Markdown-preview
 mapn("<localleader>mp", "<cmd>MdKite start<cr>", "Start live Preview")
 mapn("<localleader>mr", "<cmd>MdKite refresh<cr>", "Refresh live Preview")
+-- Dap keymaps
+
+mapn("<leader>dc", function()
+	require("dap").continue()
+end, "DAP Continue")
+mapn("<leader>dn", function()
+	require("dap").step_over()
+end, "DAP Step Over")
+mapn("<leader>ds", function()
+	require("dap").step_into()
+end, "DAP Step Into")
+mapn("<leader>dso", function()
+	require("dap").step_out()
+end, "DAP Step Out")
+mapn("<leader>db", function()
+	require("dap").toggle_breakpoint()
+end, "DAP Toggle Breakpoint")
 -- Some terminal keymaps
 local function set_terminal_keymaps()
 	local opts = { buffer = 0, silent = true, noremap = true }

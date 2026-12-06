@@ -3,3 +3,5 @@ vim.lsp.enable({
 	"jetls",
 	"texlab",
 })
+
+-- require("nvim-dap-julia")
